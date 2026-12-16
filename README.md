@@ -210,6 +210,7 @@ Taoist talismans (符箓, fú lù) are sacred written charms used for protection
 | **AI Ziwei Reading** | Purple Star Astrology | [reversefate.com/mingli/ziwei](https://www.reversefate.com/mingli/ziwei) |
 | **AI Liu Yao** | I Ching hexagram divination | [reversefate.com/mingli/liuyao](https://www.reversefate.com/mingli/liuyao) |
 | **Dream Interpretation** | 300+ dream symbol database | [reversefate.com/mingli/dream](https://www.reversefate.com/mingli/dream) |
+| **Yuheng (玉衡)** | Trilingual BaZi, Zi Wei, Liu Yao and Qi Men reports with classical-source citations | [panguhub.work](https://panguhub.work) |
 
 ---
 
