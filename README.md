@@ -104,6 +104,7 @@
 
 ### Online Tools
 
+- [Chinese Zodiac Calculator](https://chinamaxxingguide.com/tools/zodiac/) — Birth-year lookup of zodiac animal, heavenly stem, earthly branch and element, with the Lunar New Year boundary handled.
 - **[Daily Taoist Oracle (每日灵签)](https://oracle.reversefate.com)** — Free daily fortune slip drawn from Taoist temple tradition.
 - **[DeHuiTang AI Divination Tools](https://www.reversefate.com/mingli/bazi)** — AI-powered Bazi, Ziwei, Liu Yao, and Dream Interpretation tools.
 - [I Ching Online](https://www.onlineclarity.co.uk/) — Interactive I Ching consultation.
